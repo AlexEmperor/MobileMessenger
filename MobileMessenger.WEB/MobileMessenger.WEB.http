@@ -1,0 +1,6 @@
+@MobileMessenger.WEB_HostAddress = http://localhost:5114
+
+GET {{MobileMessenger.WEB_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
