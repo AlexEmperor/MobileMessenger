@@ -1,0 +1,47 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:viewmodel ="clr-namespace:MobileMessenger.App.ViewModels"
+             x:Class="MobileMessenger.App.Views.LoginPage">
+    
+    <ContentPage.BindingContext>
+        <viewmodel:LoginPageViewModel/>
+    </ContentPage.BindingContext>
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="30,0"
+            Spacing="25">
+            <Image
+                Source="dotnet_bot.png"
+                HeightRequest="185"
+                Aspect="AspectFit"/>
+
+            <Label
+                Text="Login"
+                Style="{StaticResource Headline}"
+                SemanticProperties.HeadingLevel="Level2" />
+            <Entry HorizontalTextAlignment="Center" FontSize="16" Text="{Binding Login}"/>
+
+            <Label
+                Text="Password"
+                Style="{StaticResource SubHeadline}"
+                SemanticProperties.HeadingLevel="Level2" />
+            <Entry HorizontalTextAlignment="Center" IsPassword="True" Text="{Binding Password}"/>
+            
+            <Button
+                Text="Sign In" 
+                IsEnabled="{Binding CanSignIn}"
+                HorizontalOptions="Fill" Command="{Binding SignInCommand}"/>
+
+            <Button 
+                Text="SignUp" 
+                HorizontalOptions="Fill" 
+                BackgroundColor="{StaticResource Secondary}" 
+                TextColor="{StaticResource Black}"
+                Command="{Binding SignUpCommand}"/>
+            
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>

@@ -3,13 +3,14 @@
     x:Class="MobileMessenger.App.AppShell"
     xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
     xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
-    xmlns:local="clr-namespace:MobileMessenger.App"
+    xmlns:local="clr-namespace:MobileMessenger.App.Views"
     Shell.FlyoutBehavior="Disabled"
     Title="MobileMessenger.App">
 
     <ShellContent
-        Title="Home"
-        ContentTemplate="{DataTemplate local:MainPage}"
+        Title="Login"
+        ContentTemplate="{DataTemplate local:LoginPage}"
         Route="MainPage" />
+    
 
 </Shell>

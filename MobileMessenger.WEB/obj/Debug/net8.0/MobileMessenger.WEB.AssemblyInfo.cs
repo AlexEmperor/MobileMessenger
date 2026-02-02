@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MobileMessenger.WEB")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6b4d973429473de2a4794e5c5388a85bbbd7c92a")]
 [assembly: System.Reflection.AssemblyProductAttribute("MobileMessenger.WEB")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MobileMessenger.WEB")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

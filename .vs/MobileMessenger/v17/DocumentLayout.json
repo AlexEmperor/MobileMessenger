@@ -3,20 +3,36 @@
   "WorkspaceRootPath": "C:\\Git\\MobileMessenger\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{6881FA50-DAA1-434B-A15D-4D4174A2DC08}|MobileMessenger.WEB\\MobileMessenger.WEB.csproj|c:\\git\\mobilemessenger\\mobilemessenger.web\\controllers\\chatscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6881FA50-DAA1-434B-A15D-4D4174A2DC08}|MobileMessenger.WEB\\MobileMessenger.WEB.csproj|solutionrelative:mobilemessenger.web\\controllers\\chatscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{E308046A-837F-4862-9AE8-2BB35880BDE3}|MobileMessenger.App\\MobileMessenger.App.csproj|c:\\git\\mobilemessenger\\mobilemessenger.app\\viewmodels\\mainpageviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E308046A-837F-4862-9AE8-2BB35880BDE3}|MobileMessenger.App\\MobileMessenger.App.csproj|solutionrelative:mobilemessenger.app\\viewmodels\\mainpageviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{6881FA50-DAA1-434B-A15D-4D4174A2DC08}|MobileMessenger.WEB\\MobileMessenger.WEB.csproj|c:\\git\\mobilemessenger\\mobilemessenger.web\\models\\interfaces\\iusersservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6881FA50-DAA1-434B-A15D-4D4174A2DC08}|MobileMessenger.WEB\\MobileMessenger.WEB.csproj|solutionrelative:mobilemessenger.web\\models\\interfaces\\iusersservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{E308046A-837F-4862-9AE8-2BB35880BDE3}|MobileMessenger.App\\MobileMessenger.App.csproj|c:\\git\\mobilemessenger\\mobilemessenger.app\\services\\commonrequestservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E308046A-837F-4862-9AE8-2BB35880BDE3}|MobileMessenger.App\\MobileMessenger.App.csproj|solutionrelative:mobilemessenger.app\\services\\commonrequestservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{6881FA50-DAA1-434B-A15D-4D4174A2DC08}|MobileMessenger.WEB\\MobileMessenger.WEB.csproj|c:\\git\\mobilemessenger\\mobilemessenger.web\\models\\interfaces\\ichatservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6881FA50-DAA1-434B-A15D-4D4174A2DC08}|MobileMessenger.WEB\\MobileMessenger.WEB.csproj|solutionrelative:mobilemessenger.web\\models\\interfaces\\ichatservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{E308046A-837F-4862-9AE8-2BB35880BDE3}|MobileMessenger.App\\MobileMessenger.App.csproj|c:\\git\\mobilemessenger\\mobilemessenger.app\\viewmodels\\loginpageviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E308046A-837F-4862-9AE8-2BB35880BDE3}|MobileMessenger.App\\MobileMessenger.App.csproj|solutionrelative:mobilemessenger.app\\viewmodels\\loginpageviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{6881FA50-DAA1-434B-A15D-4D4174A2DC08}|MobileMessenger.WEB\\MobileMessenger.WEB.csproj|c:\\git\\mobilemessenger\\mobilemessenger.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6881FA50-DAA1-434B-A15D-4D4174A2DC08}|MobileMessenger.WEB\\MobileMessenger.WEB.csproj|solutionrelative:mobilemessenger.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{E308046A-837F-4862-9AE8-2BB35880BDE3}|MobileMessenger.App\\MobileMessenger.App.csproj|c:\\git\\mobilemessenger\\mobilemessenger.app\\services\\userrequestservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E308046A-837F-4862-9AE8-2BB35880BDE3}|MobileMessenger.App\\MobileMessenger.App.csproj|solutionrelative:mobilemessenger.app\\services\\userrequestservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E308046A-837F-4862-9AE8-2BB35880BDE3}|MobileMessenger.App\\MobileMessenger.App.csproj|c:\\git\\mobilemessenger\\mobilemessenger.app\\models\\loginpasswordmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E308046A-837F-4862-9AE8-2BB35880BDE3}|MobileMessenger.App\\MobileMessenger.App.csproj|solutionrelative:mobilemessenger.app\\models\\loginpasswordmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E308046A-837F-4862-9AE8-2BB35880BDE3}|MobileMessenger.App\\MobileMessenger.App.csproj|c:\\git\\mobilemessenger\\mobilemessenger.app\\views\\loginpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E308046A-837F-4862-9AE8-2BB35880BDE3}|MobileMessenger.App\\MobileMessenger.App.csproj|solutionrelative:mobilemessenger.app\\views\\loginpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E308046A-837F-4862-9AE8-2BB35880BDE3}|MobileMessenger.App\\MobileMessenger.App.csproj|c:\\git\\mobilemessenger\\mobilemessenger.app\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E308046A-837F-4862-9AE8-2BB35880BDE3}|MobileMessenger.App\\MobileMessenger.App.csproj|solutionrelative:mobilemessenger.app\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E308046A-837F-4862-9AE8-2BB35880BDE3}|MobileMessenger.App\\MobileMessenger.App.csproj|c:\\git\\mobilemessenger\\mobilemessenger.app\\viewmodels\\signuppageviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E308046A-837F-4862-9AE8-2BB35880BDE3}|MobileMessenger.App\\MobileMessenger.App.csproj|solutionrelative:mobilemessenger.app\\viewmodels\\signuppageviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -26,7 +42,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 8,
+          "SelectedChildIndex": 10,
           "Children": [
             {
               "$type": "Bookmark",
@@ -62,54 +78,106 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "ChatsController.cs",
-              "DocumentMoniker": "C:\\Git\\MobileMessenger\\MobileMessenger.WEB\\Controllers\\ChatsController.cs",
-              "RelativeDocumentMoniker": "MobileMessenger.WEB\\Controllers\\ChatsController.cs",
-              "ToolTip": "C:\\Git\\MobileMessenger\\MobileMessenger.WEB\\Controllers\\ChatsController.cs",
-              "RelativeToolTip": "MobileMessenger.WEB\\Controllers\\ChatsController.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 4,
+              "Title": "LoginPasswordModel.cs",
+              "DocumentMoniker": "C:\\Git\\MobileMessenger\\MobileMessenger.App\\Models\\LoginPasswordModel.cs",
+              "RelativeDocumentMoniker": "MobileMessenger.App\\Models\\LoginPasswordModel.cs",
+              "ToolTip": "C:\\Git\\MobileMessenger\\MobileMessenger.App\\Models\\LoginPasswordModel.cs",
+              "RelativeToolTip": "MobileMessenger.App\\Models\\LoginPasswordModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-01T08:53:00.645Z",
+              "WhenOpened": "2026-02-02T15:25:00.086Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "IUsersService.cs",
-              "DocumentMoniker": "C:\\Git\\MobileMessenger\\MobileMessenger.WEB\\Models\\Interfaces\\IUsersService.cs",
-              "RelativeDocumentMoniker": "MobileMessenger.WEB\\Models\\Interfaces\\IUsersService.cs",
-              "ToolTip": "C:\\Git\\MobileMessenger\\MobileMessenger.WEB\\Models\\Interfaces\\IUsersService.cs",
-              "RelativeToolTip": "MobileMessenger.WEB\\Models\\Interfaces\\IUsersService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Title": "CommonRequestService.cs",
+              "DocumentMoniker": "C:\\Git\\MobileMessenger\\MobileMessenger.App\\Services\\CommonRequestService.cs",
+              "RelativeDocumentMoniker": "MobileMessenger.App\\Services\\CommonRequestService.cs",
+              "ToolTip": "C:\\Git\\MobileMessenger\\MobileMessenger.App\\Services\\CommonRequestService.cs",
+              "RelativeToolTip": "MobileMessenger.App\\Services\\CommonRequestService.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAYwDAAAAAQAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-01T08:51:57.484Z",
+              "WhenOpened": "2026-02-02T15:24:30.451Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "IChatService.cs",
-              "DocumentMoniker": "C:\\Git\\MobileMessenger\\MobileMessenger.WEB\\Models\\Interfaces\\IChatService.cs",
-              "RelativeDocumentMoniker": "MobileMessenger.WEB\\Models\\Interfaces\\IChatService.cs",
-              "ToolTip": "C:\\Git\\MobileMessenger\\MobileMessenger.WEB\\Models\\Interfaces\\IChatService.cs",
-              "RelativeToolTip": "MobileMessenger.WEB\\Models\\Interfaces\\IChatService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 0,
+              "Title": "MainPageViewModel.cs",
+              "DocumentMoniker": "C:\\Git\\MobileMessenger\\MobileMessenger.App\\ViewModels\\MainPageViewModel.cs",
+              "RelativeDocumentMoniker": "MobileMessenger.App\\ViewModels\\MainPageViewModel.cs",
+              "ToolTip": "C:\\Git\\MobileMessenger\\MobileMessenger.App\\ViewModels\\MainPageViewModel.cs",
+              "RelativeToolTip": "MobileMessenger.App\\ViewModels\\MainPageViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-01T08:51:25.031Z",
+              "WhenOpened": "2026-02-02T15:16:45.768Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Git\\MobileMessenger\\MobileMessenger.App\\App.xaml.cs",
+              "RelativeDocumentMoniker": "MobileMessenger.App\\App.xaml.cs",
+              "ToolTip": "C:\\Git\\MobileMessenger\\MobileMessenger.App\\App.xaml.cs",
+              "RelativeToolTip": "MobileMessenger.App\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T15:11:22.264Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 3,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Git\\MobileMessenger\\MobileMessenger.WEB\\Program.cs",
-              "RelativeDocumentMoniker": "MobileMessenger.WEB\\Program.cs",
-              "ToolTip": "C:\\Git\\MobileMessenger\\MobileMessenger.WEB\\Program.cs",
-              "RelativeToolTip": "MobileMessenger.WEB\\Program.cs",
-              "ViewState": "AgIAAAQAAAAAAAAAAAAAACUAAAAAAAAAAAAAAA==",
+              "Title": "UserRequestService.cs",
+              "DocumentMoniker": "C:\\Git\\MobileMessenger\\MobileMessenger.App\\Services\\UserRequestService.cs",
+              "RelativeDocumentMoniker": "MobileMessenger.App\\Services\\UserRequestService.cs",
+              "ToolTip": "C:\\Git\\MobileMessenger\\MobileMessenger.App\\Services\\UserRequestService.cs",
+              "RelativeToolTip": "MobileMessenger.App\\Services\\UserRequestService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAArAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-31T18:21:49.217Z",
+              "WhenOpened": "2026-02-02T08:28:59.595Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "SignUpPageViewModel.cs",
+              "DocumentMoniker": "C:\\Git\\MobileMessenger\\MobileMessenger.App\\ViewModels\\SignUpPageViewModel.cs",
+              "RelativeDocumentMoniker": "MobileMessenger.App\\ViewModels\\SignUpPageViewModel.cs",
+              "ToolTip": "C:\\Git\\MobileMessenger\\MobileMessenger.App\\ViewModels\\SignUpPageViewModel.cs",
+              "RelativeToolTip": "MobileMessenger.App\\ViewModels\\SignUpPageViewModel.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAA5wEEAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T07:15:25.872Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LoginPageViewModel.cs",
+              "DocumentMoniker": "C:\\Git\\MobileMessenger\\MobileMessenger.App\\ViewModels\\LoginPageViewModel.cs",
+              "RelativeDocumentMoniker": "MobileMessenger.App\\ViewModels\\LoginPageViewModel.cs",
+              "ToolTip": "C:\\Git\\MobileMessenger\\MobileMessenger.App\\ViewModels\\LoginPageViewModel.cs",
+              "RelativeToolTip": "MobileMessenger.App\\ViewModels\\LoginPageViewModel.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAQwCQAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T06:49:55.727Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "LoginPage.xaml",
+              "DocumentMoniker": "C:\\Git\\MobileMessenger\\MobileMessenger.App\\Views\\LoginPage.xaml",
+              "RelativeDocumentMoniker": "MobileMessenger.App\\Views\\LoginPage.xaml",
+              "ToolTip": "C:\\Git\\MobileMessenger\\MobileMessenger.App\\Views\\LoginPage.xaml",
+              "RelativeToolTip": "MobileMessenger.App\\Views\\LoginPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-02T06:26:09.356Z",
               "EditorCaption": ""
             }
           ]

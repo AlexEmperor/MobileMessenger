@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MobileMessenger.App.Views.SignUp"
+             Title="SignUpPage"
+             xmlns:viewmodel ="clr-namespace:MobileMessenger.App.ViewModels">
+
+    <ContentPage.BindingContext>
+    <viewmodel:SignUpPageViewModel/>
+    </ContentPage.BindingContext>
+    
+    <VerticalStackLayout VerticalOptions="Center">
+        <Label 
+            Text="Email"
+            VerticalOptions="Center" 
+            HorizontalOptions="Center" />
+        <Entry HorizontalTextAlignment="Center"
+               FontSize="16" 
+               Text="{Binding Login}"/>
+
+        <Label 
+            Text="Password"
+            VerticalOptions="Center" 
+            HorizontalOptions="Center" />
+        <Entry HorizontalTextAlignment="Center"
+               IsPassword="True" 
+               Text="{Binding Password}"/>
+
+        <Label Text="Password again"
+                VerticalOptions="Center" 
+                HorizontalOptions="Center" />
+        <Entry HorizontalTextAlignment="Center"
+               IsPassword="True"
+               Text="{Binding PasswordAccept}"/>
+
+        <Button
+    Text="Sign Up" 
+    HorizontalOptions="Fill" Command="{Binding CreateCommand}"/>
+
+
+    </VerticalStackLayout>
+</ContentPage>

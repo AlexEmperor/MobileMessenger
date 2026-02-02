@@ -315,3 +315,6 @@ C:\Git\MobileMessenger\MobileMessenger.App\obj\Debug\net8.0-ios\iossimulator-x64
 C:\Git\MobileMessenger\MobileMessenger.App\obj\Debug\net8.0-ios\iossimulator-x64\MobileMessenger.App.pdb
 C:\Git\MobileMessenger\MobileMessenger.App\obj\Debug\net8.0-ios\iossimulator-x64\MobileMessenger.App.genruntimeconfig.cache
 C:\Git\MobileMessenger\MobileMessenger.App\obj\Debug\net8.0-ios\iossimulator-x64\ref\MobileMessenger.App.dll
+C:\Git\MobileMessenger\MobileMessenger.App\obj\Debug\net8.0-ios\iossimulator-x64\MobileMessenger.App.sourcelink.json
+C:\Git\MobileMessenger\MobileMessenger.App\bin\Debug\net8.0-ios\iossimulator-x64\CommunityToolkit.Mvvm.dll
+C:\Git\MobileMessenger\MobileMessenger.App\bin\Debug\net8.0-ios\iossimulator-x64\Newtonsoft.Json.dll
